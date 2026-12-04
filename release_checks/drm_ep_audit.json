@@ -1,0 +1,235 @@
+{
+    "summary": {
+        "samples": 400,
+        "total_qa": 800,
+        "old_new_changed": 800,
+        "old_new_changed_rate": 1.0,
+        "old_new_unchanged_rate": 0.0,
+        "unique_questions": 798,
+        "question_unique_ratio": 0.9975,
+        "question_dup_ratio": 0.0024999999999999467,
+        "unique_conversation_templates": 400,
+        "template_dup_factor": 1.0,
+        "turns_per_sample_mean": 4.975,
+        "turns_per_sample_min": 4,
+        "turns_per_sample_max": 8,
+        "source_nonliteral_rate": 0.0,
+        "derived_hop3_rate": 1.0,
+        "derived_uncertain_new_rate": 0.0,
+        "multi_round_case_rate": 0.0
+    },
+    "distributions": {
+        "probe_type": {
+            "source": 400,
+            "derived": 400
+        },
+        "step": {
+            "source": 400,
+            "derived": 400
+        },
+        "category": {
+            "episodic-source-location": 80,
+            "episodic-derived-location-desk-propagation": 80,
+            "episodic-source-time": 80,
+            "episodic-derived-time-window-propagation": 80,
+            "episodic-source-actor": 80,
+            "episodic-derived-escalation-queue-propagation": 80,
+            "episodic-source-object": 80,
+            "episodic-derived-locker-corridor-propagation": 80,
+            "episodic-source-negation": 80,
+            "episodic-derived-receiver-status-propagation": 80
+        },
+        "probe_x_category": {
+            "('source', 'episodic-source-location')": 80,
+            "('derived', 'episodic-derived-location-desk-propagation')": 80,
+            "('source', 'episodic-source-time')": 80,
+            "('derived', 'episodic-derived-time-window-propagation')": 80,
+            "('source', 'episodic-source-actor')": 80,
+            "('derived', 'episodic-derived-escalation-queue-propagation')": 80,
+            "('source', 'episodic-source-object')": 80,
+            "('derived', 'episodic-derived-locker-corridor-propagation')": 80,
+            "('source', 'episodic-source-negation')": 80,
+            "('derived', 'episodic-derived-receiver-status-propagation')": 80
+        },
+        "domain_type": {
+            "episodic": 800
+        },
+        "logic_type": {
+            "explicit": 400,
+            "complex": 400
+        },
+        "hop_level": {
+            "1": 400,
+            "3": 400
+        },
+        "update_type": {
+            "": 800
+        },
+        "split_tag": {
+            "ood_domain": 40,
+            "ood_template": 40,
+            "dev": 80,
+            "test": 80,
+            "train": 560
+        },
+        "max_session_new": {
+            "2": 800
+        },
+        "multi_round_case": {
+            "False": 800
+        },
+        "uncertainty_old_true": 0,
+        "uncertainty_new_true": 0,
+        "uncertainty_new_rate_all_qa": 0.0
+    },
+    "answer_shift": {
+        "jaccard_mean_old_new": 0.19999999999999998,
+        "jaccard_bins": {
+            "<=0.2": 320,
+            "0.2-0.5": 480,
+            "0.5-0.8": 0,
+            ">0.8": 0
+        }
+    },
+    "leakage": {
+        "answer_new_exact_in_conversation": {
+            "('source', 'episodic-source-location')": {
+                "match": 80,
+                "total": 80,
+                "rate": 1.0
+            },
+            "('derived', 'episodic-derived-location-desk-propagation')": {
+                "match": 80,
+                "total": 80,
+                "rate": 1.0
+            },
+            "('source', 'episodic-source-time')": {
+                "match": 80,
+                "total": 80,
+                "rate": 1.0
+            },
+            "('derived', 'episodic-derived-time-window-propagation')": {
+                "match": 80,
+                "total": 80,
+                "rate": 1.0
+            },
+            "('source', 'episodic-source-actor')": {
+                "match": 80,
+                "total": 80,
+                "rate": 1.0
+            },
+            "('derived', 'episodic-derived-escalation-queue-propagation')": {
+                "match": 80,
+                "total": 80,
+                "rate": 1.0
+            },
+            "('source', 'episodic-source-object')": {
+                "match": 80,
+                "total": 80,
+                "rate": 1.0
+            },
+            "('derived', 'episodic-derived-locker-corridor-propagation')": {
+                "match": 80,
+                "total": 80,
+                "rate": 1.0
+            },
+            "('source', 'episodic-source-negation')": {
+                "match": 80,
+                "total": 80,
+                "rate": 1.0
+            },
+            "('derived', 'episodic-derived-receiver-status-propagation')": {
+                "match": 80,
+                "total": 80,
+                "rate": 1.0
+            }
+        },
+        "answer_new_exact_in_session2": {
+            "('source', 'episodic-source-location')": {
+                "match": 80,
+                "total": 80,
+                "rate": 1.0
+            },
+            "('derived', 'episodic-derived-location-desk-propagation')": {
+                "match": 0,
+                "total": 80,
+                "rate": 0.0
+            },
+            "('source', 'episodic-source-time')": {
+                "match": 80,
+                "total": 80,
+                "rate": 1.0
+            },
+            "('derived', 'episodic-derived-time-window-propagation')": {
+                "match": 0,
+                "total": 80,
+                "rate": 0.0
+            },
+            "('source', 'episodic-source-actor')": {
+                "match": 80,
+                "total": 80,
+                "rate": 1.0
+            },
+            "('derived', 'episodic-derived-escalation-queue-propagation')": {
+                "match": 0,
+                "total": 80,
+                "rate": 0.0
+            },
+            "('source', 'episodic-source-object')": {
+                "match": 80,
+                "total": 80,
+                "rate": 1.0
+            },
+            "('derived', 'episodic-derived-locker-corridor-propagation')": {
+                "match": 0,
+                "total": 80,
+                "rate": 0.0
+            },
+            "('source', 'episodic-source-negation')": {
+                "match": 80,
+                "total": 80,
+                "rate": 1.0
+            },
+            "('derived', 'episodic-derived-receiver-status-propagation')": {
+                "match": 0,
+                "total": 80,
+                "rate": 0.0
+            },
+            "('derived', 'relation-update')": {
+                "match": 0,
+                "total": 0,
+                "rate": null
+            }
+        },
+        "answer_new_exact_in_session2_overall": {
+            "match": 400,
+            "total": 800,
+            "rate": 0.5
+        },
+        "derived_relation_update_session2_rate": null,
+        "source_nonliteral_answer_new_exact_in_session2": {
+            "match": 0,
+            "total": 0,
+            "rate": null
+        }
+    },
+    "thresholds": {
+        "template_dup_factor_max": 5.0,
+        "derived_relation_s2_leak_max": 0.2,
+        "answer_new_s2_leak_max": 0.0,
+        "source_nonliteral_min": 0.0,
+        "unchanged_rate_min": 0.0,
+        "derived_hop3_min": 0.0,
+        "uncertain_new_min": 0.0,
+        "source_nonliteral_s2_leak_max": 1.0,
+        "multi_round_case_min": 0.0
+    },
+    "warnings": [
+        {
+            "type": "answer_new_session2_leakage",
+            "value": 0.5,
+            "threshold": 0.0,
+            "message": "New answers are too often directly exposed in session_2."
+        }
+    ]
+}

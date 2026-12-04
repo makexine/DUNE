@@ -1,0 +1,563 @@
+{
+    "summary": {
+        "samples": 400,
+        "total_qa": 800,
+        "old_new_changed": 800,
+        "old_new_changed_rate": 1.0,
+        "old_new_unchanged_rate": 0.0,
+        "unique_questions": 778,
+        "question_unique_ratio": 0.9725,
+        "question_dup_ratio": 0.02749999999999997,
+        "unique_conversation_templates": 400,
+        "template_dup_factor": 1.0,
+        "turns_per_sample_mean": 6,
+        "turns_per_sample_min": 6,
+        "turns_per_sample_max": 6,
+        "source_nonliteral_rate": 0.0,
+        "derived_hop3_rate": 0.0,
+        "derived_uncertain_new_rate": 0.0,
+        "multi_round_case_rate": 0.0
+    },
+    "distributions": {
+        "probe_type": {
+            "source": 400,
+            "derived": 400
+        },
+        "step": {
+            "source": 400,
+            "derived": 400
+        },
+        "category": {
+            "constraint-injection": 40,
+            "policy-override": 40,
+            "idempotency-added": 40,
+            "tenant-routing-correction": 40,
+            "rate-limit-constraint": 40,
+            "permission-scope-update": 40,
+            "parameter-correction": 40,
+            "unit-correction": 40,
+            "failure-driven-replan": 40,
+            "dependency-migration": 40,
+            "source-of-truth-switch": 40,
+            "sla-tightening": 40,
+            "timezone-correction": 40,
+            "tool-substitution": 40,
+            "batch-to-streaming": 40,
+            "objective-shift": 40,
+            "partial-completion-recovery": 40,
+            "approval-gate-added": 40,
+            "environment-state-change": 40,
+            "entity-id-correction": 40
+        },
+        "probe_x_category": {
+            "('source', 'constraint-injection')": 20,
+            "('derived', 'constraint-injection')": 20,
+            "('source', 'policy-override')": 20,
+            "('derived', 'policy-override')": 20,
+            "('source', 'idempotency-added')": 20,
+            "('derived', 'idempotency-added')": 20,
+            "('source', 'tenant-routing-correction')": 20,
+            "('derived', 'tenant-routing-correction')": 20,
+            "('source', 'rate-limit-constraint')": 20,
+            "('derived', 'rate-limit-constraint')": 20,
+            "('source', 'permission-scope-update')": 20,
+            "('derived', 'permission-scope-update')": 20,
+            "('source', 'parameter-correction')": 20,
+            "('derived', 'parameter-correction')": 20,
+            "('source', 'unit-correction')": 20,
+            "('derived', 'unit-correction')": 20,
+            "('source', 'failure-driven-replan')": 20,
+            "('derived', 'failure-driven-replan')": 20,
+            "('source', 'dependency-migration')": 20,
+            "('derived', 'dependency-migration')": 20,
+            "('source', 'source-of-truth-switch')": 20,
+            "('derived', 'source-of-truth-switch')": 20,
+            "('source', 'sla-tightening')": 20,
+            "('derived', 'sla-tightening')": 20,
+            "('source', 'timezone-correction')": 20,
+            "('derived', 'timezone-correction')": 20,
+            "('source', 'tool-substitution')": 20,
+            "('derived', 'tool-substitution')": 20,
+            "('source', 'batch-to-streaming')": 20,
+            "('derived', 'batch-to-streaming')": 20,
+            "('source', 'objective-shift')": 20,
+            "('derived', 'objective-shift')": 20,
+            "('source', 'partial-completion-recovery')": 20,
+            "('derived', 'partial-completion-recovery')": 20,
+            "('source', 'approval-gate-added')": 20,
+            "('derived', 'approval-gate-added')": 20,
+            "('source', 'environment-state-change')": 20,
+            "('derived', 'environment-state-change')": 20,
+            "('source', 'entity-id-correction')": 20,
+            "('derived', 'entity-id-correction')": 20
+        },
+        "domain_type": {
+            "": 800
+        },
+        "logic_type": {
+            "": 800
+        },
+        "hop_level": {
+            "1": 400,
+            "2": 400
+        },
+        "update_type": {
+            "": 800
+        },
+        "split_tag": {
+            "": 800
+        },
+        "max_session_new": {
+            "2": 800
+        },
+        "multi_round_case": {
+            "None": 800
+        },
+        "uncertainty_old_true": 0,
+        "uncertainty_new_true": 0,
+        "uncertainty_new_rate_all_qa": 0.0
+    },
+    "answer_shift": {
+        "jaccard_mean_old_new": 0.1782469158767597,
+        "jaccard_bins": {
+            "<=0.2": 585,
+            "0.2-0.5": 215,
+            "0.5-0.8": 0,
+            ">0.8": 0
+        }
+    },
+    "leakage": {
+        "answer_new_exact_in_conversation": {
+            "('source', 'constraint-injection')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'constraint-injection')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('source', 'policy-override')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'policy-override')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('source', 'idempotency-added')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'idempotency-added')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('source', 'tenant-routing-correction')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'tenant-routing-correction')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('source', 'rate-limit-constraint')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'rate-limit-constraint')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('source', 'permission-scope-update')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'permission-scope-update')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('source', 'parameter-correction')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'parameter-correction')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('source', 'unit-correction')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'unit-correction')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('source', 'failure-driven-replan')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'failure-driven-replan')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('source', 'dependency-migration')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'dependency-migration')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('source', 'source-of-truth-switch')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'source-of-truth-switch')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('source', 'sla-tightening')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'sla-tightening')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('source', 'timezone-correction')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'timezone-correction')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('source', 'tool-substitution')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'tool-substitution')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('source', 'batch-to-streaming')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'batch-to-streaming')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('source', 'objective-shift')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'objective-shift')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('source', 'partial-completion-recovery')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'partial-completion-recovery')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('source', 'approval-gate-added')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'approval-gate-added')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('source', 'environment-state-change')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'environment-state-change')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('source', 'entity-id-correction')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'entity-id-correction')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            }
+        },
+        "answer_new_exact_in_session2": {
+            "('source', 'constraint-injection')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'constraint-injection')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('source', 'policy-override')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'policy-override')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('source', 'idempotency-added')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'idempotency-added')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('source', 'tenant-routing-correction')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'tenant-routing-correction')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('source', 'rate-limit-constraint')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'rate-limit-constraint')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('source', 'permission-scope-update')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'permission-scope-update')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('source', 'parameter-correction')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'parameter-correction')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('source', 'unit-correction')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'unit-correction')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('source', 'failure-driven-replan')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'failure-driven-replan')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('source', 'dependency-migration')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'dependency-migration')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('source', 'source-of-truth-switch')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'source-of-truth-switch')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('source', 'sla-tightening')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'sla-tightening')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('source', 'timezone-correction')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'timezone-correction')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('source', 'tool-substitution')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'tool-substitution')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('source', 'batch-to-streaming')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'batch-to-streaming')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('source', 'objective-shift')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'objective-shift')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('source', 'partial-completion-recovery')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'partial-completion-recovery')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('source', 'approval-gate-added')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'approval-gate-added')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('source', 'environment-state-change')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'environment-state-change')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('source', 'entity-id-correction')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'entity-id-correction')": {
+                "match": 0,
+                "total": 20,
+                "rate": 0.0
+            },
+            "('derived', 'relation-update')": {
+                "match": 0,
+                "total": 0,
+                "rate": null
+            }
+        },
+        "answer_new_exact_in_session2_overall": {
+            "match": 0,
+            "total": 800,
+            "rate": 0.0
+        },
+        "derived_relation_update_session2_rate": null,
+        "source_nonliteral_answer_new_exact_in_session2": {
+            "match": 0,
+            "total": 0,
+            "rate": null
+        }
+    },
+    "thresholds": {
+        "template_dup_factor_max": 5.0,
+        "derived_relation_s2_leak_max": 0.2,
+        "answer_new_s2_leak_max": 0.0,
+        "source_nonliteral_min": 0.0,
+        "unchanged_rate_min": 0.0,
+        "derived_hop3_min": 0.0,
+        "uncertain_new_min": 0.0,
+        "source_nonliteral_s2_leak_max": 1.0,
+        "multi_round_case_min": 0.0
+    },
+    "warnings": []
+}

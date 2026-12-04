@@ -1,0 +1,6 @@
+{
+  "baseline_implementation_imports": [],
+  "sensitive_pattern_findings": [],
+  "python_files": 16,
+  "note": "pattern-based check; source code and dataset hashes recorded separately"
+}

@@ -1,0 +1,193 @@
+{
+  "scope": "DUNE method and 3200 canonical DRM scenarios; no baseline implementations or borrowed metrics/harness",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 88,
+      "sha256": "de0bbb64056a25aec3ffb88889273a9f8b080bb11f7623bebf2c577ca23cc121"
+    },
+    {
+      "path": "BASELINES.md",
+      "bytes": 966,
+      "sha256": "bdd6811ae05e3e910c58dc4422e37a9f8fe775cbf33a91e6a3a8159329f3a4e8"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3830,
+      "sha256": "05e2f70cd0c65d85865b2def3a57592378084148f62a0d89f65f6fcaeeac81ca"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 2014,
+      "sha256": "c14a994a17050f53e232b9ccb17736bdf30fd89535200cdd442c871af22ea0cd"
+    },
+    {
+      "path": "dataset/README.md",
+      "bytes": 3695,
+      "sha256": "70bdd3c05024fabe608666b7de296924e9c8bda85f8bb859ca1114d272bc6a36"
+    },
+    {
+      "path": "dataset/drm_ep.json",
+      "bytes": 2735782,
+      "sha256": "1bcf90eb9aedbdecb71d5e8a26ce20b5ffab535efc42379b86ebe960cc1b9c05",
+      "scenarios": 400,
+      "questions_per_round": 800,
+      "unchanged_from_canonical": true
+    },
+    {
+      "path": "dataset/drm_se.json",
+      "bytes": 16725141,
+      "sha256": "f78c9152f7b4251f71d17ec68278649a6f267dbb630c92417abfae262790d987",
+      "scenarios": 2400,
+      "questions_per_round": 4800,
+      "unchanged_from_canonical": true
+    },
+    {
+      "path": "dataset/drm_tool.json",
+      "bytes": 1974406,
+      "sha256": "f23445d19afa5f510a7a2e9a20e28331603ec30a0624b0213dda7bcd458bd7c1",
+      "scenarios": 400,
+      "questions_per_round": 800,
+      "unchanged_from_canonical": true
+    },
+    {
+      "path": "dune/__init__.py",
+      "bytes": 65,
+      "sha256": "51a6f4247c9b4596ba2ad02d7f2c050bead49a52a9a9deb826c497d4255797e4"
+    },
+    {
+      "path": "dune/global_propagation.py",
+      "bytes": 77356,
+      "sha256": "3906229dabf1ce2a2284634ee1afc4ad389daf5280066ae82d450a8c0861d5d9",
+      "unchanged_from_method_source": true
+    },
+    {
+      "path": "dune/proposition_parser.py",
+      "bytes": 6675,
+      "sha256": "06001970befb3ea8d62f6c52e4873571370af4227d79f091954cd51a1a83e5e8",
+      "unchanged_from_method_source": true
+    },
+    {
+      "path": "dune/runtime_policy.py",
+      "bytes": 3970,
+      "sha256": "50e4a1730c65e0a84ec9ac57ec6548674f38d18ec1acac664e693015eed88ed3",
+      "unchanged_from_method_source": true
+    },
+    {
+      "path": "dune/state_graph.py",
+      "bytes": 77070,
+      "sha256": "0c22fc20164396d532edd70c58399708d5d723ad385d17db09e24ac262d7c326",
+      "unchanged_from_method_source": true
+    },
+    {
+      "path": "dune_core_release/README.md",
+      "bytes": 3525,
+      "sha256": "e724ca761c2920fd1e13721c5ad89e5365cb54512d304ebf0ffe0114d80dc0f4"
+    },
+    {
+      "path": "dune_core_release/dune_core.py",
+      "bytes": 12294,
+      "sha256": "7e6d811480afd97550d12b24660794e4312aba83ec8a61c238dac02bd6ffe241"
+    },
+    {
+      "path": "dune_core_release/example.py",
+      "bytes": 2396,
+      "sha256": "6f7ce7c487c9133f175fdb7a3478fa97cf047e16cb1d8d4a47ed032572fbe070"
+    },
+    {
+      "path": "release_checks/drm_ep_audit.json",
+      "bytes": 7581,
+      "sha256": "a202212d77d1ecb33aca7020ad2760e11f79318b5e2da299a9f531301a991bf7"
+    },
+    {
+      "path": "release_checks/drm_se_audit.json",
+      "bytes": 12491,
+      "sha256": "b74749bf4708e48ad58a78674aa2596582d9dab8e6f522edec6fcfaa014a45e6"
+    },
+    {
+      "path": "release_checks/drm_tool_audit.json",
+      "bytes": 17809,
+      "sha256": "8d7708f178fc20e73ede0db928904fe4e91936ecd2df8e96eed7aeb85c6f5e7a"
+    },
+    {
+      "path": "release_checks/offline_checks.json",
+      "bytes": 7372,
+      "sha256": "11137575ef9dc4e2b225cae9a210c0de121629261fc980a7a8fe90153f036f44"
+    },
+    {
+      "path": "scripts/audit_drm_derived_directness.py",
+      "bytes": 4945,
+      "sha256": "2f020a91f4dace4cf688470932643c5f7a74effbbf035c92a9ce03e067e9c8a9"
+    },
+    {
+      "path": "scripts/audit_runtime_label_isolation.py",
+      "bytes": 5170,
+      "sha256": "edb4b72a231c6bcd9f59dd0364a33f936907bf74b62b43db2447f6f76f4544a8"
+    },
+    {
+      "path": "scripts/build_global_propagation_snapshot.py",
+      "bytes": 6139,
+      "sha256": "eb327b1252b08df33671c10170e9c0596932c7cf8985c22701ac41b979f8fe7d"
+    },
+    {
+      "path": "scripts/dataset_audit.py",
+      "bytes": 17921,
+      "sha256": "02c6cd48a5743ae26a4726b3faf721885daff2e191bc2a1bd1240c4a246e5bd7"
+    },
+    {
+      "path": "scripts/drm_global_quality_report.py",
+      "bytes": 2753,
+      "sha256": "7c8f5e6978796eafdf44a470ca027c247cfe63769d339c7dc2319f1de04b9d2e"
+    },
+    {
+      "path": "scripts/graph_annotation_metrics.py",
+      "bytes": 19785,
+      "sha256": "e9860b8e1728f97d5f13f7ab4d6fbe02c29a52ec42d84d05f868f701072151ea"
+    },
+    {
+      "path": "scripts/retrieve_dune.py",
+      "bytes": 1188,
+      "sha256": "dfb005c3886d38f66a79def6ddb9655f797c373753799c80802cb9b6a83cc9cd"
+    },
+    {
+      "path": "scripts/run_graph_error_sensitivity.py",
+      "bytes": 6829,
+      "sha256": "e558fa6edcd27fa3b1314c74e79d13b66fb383e1065e36c0323799a2b14806b4"
+    },
+    {
+      "path": "scripts/sample_drm_dataset.py",
+      "bytes": 2097,
+      "sha256": "05edcd3441fb6c8608821c331a71a554f5ad78edd1d6d9aebc34e09a06a6f212"
+    },
+    {
+      "path": "third_party/EPBench_DATA_CC0_DOI_METADATA.json",
+      "bytes": 6892,
+      "sha256": "09517779802386d732ade0d00648caf284a25129874c76d85113647494f21b35"
+    },
+    {
+      "path": "third_party/EPBench_MIT_LICENSE.txt",
+      "bytes": 1121,
+      "sha256": "ea1abbc5e947bbb1d0c8256fa54edb3d8b755d50d69377207b8838aa60cec9cf"
+    },
+    {
+      "path": "third_party/EP_LICENSE_RESEARCH.md",
+      "bytes": 14713,
+      "sha256": "cf687970575a6af5fd4ed1f293499591f3ed81e219c72e2931bee97aa2919fc8"
+    },
+    {
+      "path": "third_party/ToolBench-APACHE-2.0.txt",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "release_checks/package_scan.json",
+      "bytes": 187,
+      "sha256": "762d51729f10cda3285f7aa32b08c8ca3a430b4c6f4e81773453133c8e23a345"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    }
+  ]
+}

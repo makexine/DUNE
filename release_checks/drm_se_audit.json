@@ -1,0 +1,403 @@
+{
+    "summary": {
+        "samples": 2400,
+        "total_qa": 4800,
+        "old_new_changed": 4799,
+        "old_new_changed_rate": 0.9997916666666666,
+        "old_new_unchanged_rate": 0.0002083333333333659,
+        "unique_questions": 4464,
+        "question_unique_ratio": 0.93,
+        "question_dup_ratio": 0.06999999999999995,
+        "unique_conversation_templates": 2400,
+        "template_dup_factor": 1.0,
+        "turns_per_sample_mean": 12,
+        "turns_per_sample_min": 12,
+        "turns_per_sample_max": 12,
+        "source_nonliteral_rate": 1.0,
+        "derived_hop3_rate": 1.0,
+        "derived_uncertain_new_rate": 0.18,
+        "multi_round_case_rate": 0.30666666666666664
+    },
+    "distributions": {
+        "probe_type": {
+            "source": 2400,
+            "derived": 2400
+        },
+        "step": {
+            "source": 2400,
+            "derived": 2400
+        },
+        "category": {
+            "time-update": 400,
+            "rule-change": 400,
+            "relation-update": 400,
+            "precedent-update": 400,
+            "contract-clause-update": 400,
+            "evidence-reweight": 400,
+            "negation-update": 400,
+            "quantifier-update": 400,
+            "self-contradiction": 400,
+            "context-exception": 400,
+            "knowledge-conflict": 400,
+            "story-fact-revision": 400
+        },
+        "probe_x_category": {
+            "('source', 'time-update')": 200,
+            "('derived', 'time-update')": 200,
+            "('source', 'rule-change')": 200,
+            "('derived', 'rule-change')": 200,
+            "('source', 'relation-update')": 200,
+            "('derived', 'relation-update')": 200,
+            "('source', 'precedent-update')": 200,
+            "('derived', 'precedent-update')": 200,
+            "('source', 'contract-clause-update')": 200,
+            "('derived', 'contract-clause-update')": 200,
+            "('source', 'evidence-reweight')": 200,
+            "('derived', 'evidence-reweight')": 200,
+            "('source', 'negation-update')": 200,
+            "('derived', 'negation-update')": 200,
+            "('source', 'quantifier-update')": 200,
+            "('derived', 'quantifier-update')": 200,
+            "('source', 'self-contradiction')": 200,
+            "('derived', 'self-contradiction')": 200,
+            "('source', 'context-exception')": 200,
+            "('derived', 'context-exception')": 200,
+            "('source', 'knowledge-conflict')": 200,
+            "('derived', 'knowledge-conflict')": 200,
+            "('source', 'story-fact-revision')": 200,
+            "('derived', 'story-fact-revision')": 200
+        },
+        "domain_type": {
+            "temporal": 400,
+            "logical": 1200,
+            "entity_relation": 400,
+            "legal": 400,
+            "contract": 400,
+            "evidence_conflict": 400,
+            "document_consistency": 400,
+            "long_context": 400,
+            "internal_knowledge": 400,
+            "narrative": 400
+        },
+        "logic_type": {
+            "explicit": 2400,
+            "simple": 717,
+            "complex": 1683
+        },
+        "hop_level": {
+            "2": 2400,
+            "3": 2400
+        },
+        "update_type": {
+            "overwrite": 707,
+            "refine": 123,
+            "scope_narrowing": 298,
+            "condition_added": 314,
+            "unchanged": 1093,
+            "negation_flip": 313,
+            "quantifier_shift": 308,
+            "self_correction": 303,
+            "exception_inserted": 321,
+            "belief_revision": 295,
+            "summary_correction": 327,
+            "evidence_reweight": 297,
+            "exception": 101
+        },
+        "split_tag": {
+            "ood_domain": 240,
+            "ood_template": 240,
+            "dev": 480,
+            "test": 480,
+            "train": 3360
+        },
+        "max_session_new": {
+            "2": 3328,
+            "4": 1472
+        },
+        "multi_round_case": {
+            "False": 3328,
+            "True": 1472
+        },
+        "uncertainty_old_true": 0,
+        "uncertainty_new_true": 432,
+        "uncertainty_new_rate_all_qa": 0.09
+    },
+    "answer_shift": {
+        "jaccard_mean_old_new": 0.4098834047896548,
+        "jaccard_bins": {
+            "<=0.2": 772,
+            "0.2-0.5": 2694,
+            "0.5-0.8": 1299,
+            ">0.8": 35
+        }
+    },
+    "leakage": {
+        "answer_new_exact_in_conversation": {
+            "('source', 'time-update')": {
+                "match": 2,
+                "total": 200,
+                "rate": 0.01
+            },
+            "('derived', 'time-update')": {
+                "match": 14,
+                "total": 200,
+                "rate": 0.07
+            },
+            "('source', 'rule-change')": {
+                "match": 200,
+                "total": 200,
+                "rate": 1.0
+            },
+            "('derived', 'rule-change')": {
+                "match": 0,
+                "total": 200,
+                "rate": 0.0
+            },
+            "('source', 'relation-update')": {
+                "match": 200,
+                "total": 200,
+                "rate": 1.0
+            },
+            "('derived', 'relation-update')": {
+                "match": 0,
+                "total": 200,
+                "rate": 0.0
+            },
+            "('source', 'precedent-update')": {
+                "match": 200,
+                "total": 200,
+                "rate": 1.0
+            },
+            "('derived', 'precedent-update')": {
+                "match": 0,
+                "total": 200,
+                "rate": 0.0
+            },
+            "('source', 'contract-clause-update')": {
+                "match": 200,
+                "total": 200,
+                "rate": 1.0
+            },
+            "('derived', 'contract-clause-update')": {
+                "match": 0,
+                "total": 200,
+                "rate": 0.0
+            },
+            "('source', 'evidence-reweight')": {
+                "match": 200,
+                "total": 200,
+                "rate": 1.0
+            },
+            "('derived', 'evidence-reweight')": {
+                "match": 0,
+                "total": 200,
+                "rate": 0.0
+            },
+            "('source', 'negation-update')": {
+                "match": 0,
+                "total": 200,
+                "rate": 0.0
+            },
+            "('derived', 'negation-update')": {
+                "match": 0,
+                "total": 200,
+                "rate": 0.0
+            },
+            "('source', 'quantifier-update')": {
+                "match": 200,
+                "total": 200,
+                "rate": 1.0
+            },
+            "('derived', 'quantifier-update')": {
+                "match": 0,
+                "total": 200,
+                "rate": 0.0
+            },
+            "('source', 'self-contradiction')": {
+                "match": 200,
+                "total": 200,
+                "rate": 1.0
+            },
+            "('derived', 'self-contradiction')": {
+                "match": 0,
+                "total": 200,
+                "rate": 0.0
+            },
+            "('source', 'context-exception')": {
+                "match": 200,
+                "total": 200,
+                "rate": 1.0
+            },
+            "('derived', 'context-exception')": {
+                "match": 0,
+                "total": 200,
+                "rate": 0.0
+            },
+            "('source', 'knowledge-conflict')": {
+                "match": 5,
+                "total": 200,
+                "rate": 0.025
+            },
+            "('derived', 'knowledge-conflict')": {
+                "match": 5,
+                "total": 200,
+                "rate": 0.025
+            },
+            "('source', 'story-fact-revision')": {
+                "match": 200,
+                "total": 200,
+                "rate": 1.0
+            },
+            "('derived', 'story-fact-revision')": {
+                "match": 0,
+                "total": 200,
+                "rate": 0.0
+            }
+        },
+        "answer_new_exact_in_session2": {
+            "('source', 'time-update')": {
+                "match": 0,
+                "total": 200,
+                "rate": 0.0
+            },
+            "('derived', 'time-update')": {
+                "match": 0,
+                "total": 200,
+                "rate": 0.0
+            },
+            "('source', 'rule-change')": {
+                "match": 0,
+                "total": 200,
+                "rate": 0.0
+            },
+            "('derived', 'rule-change')": {
+                "match": 0,
+                "total": 200,
+                "rate": 0.0
+            },
+            "('source', 'relation-update')": {
+                "match": 0,
+                "total": 200,
+                "rate": 0.0
+            },
+            "('derived', 'relation-update')": {
+                "match": 0,
+                "total": 200,
+                "rate": 0.0
+            },
+            "('source', 'precedent-update')": {
+                "match": 0,
+                "total": 200,
+                "rate": 0.0
+            },
+            "('derived', 'precedent-update')": {
+                "match": 0,
+                "total": 200,
+                "rate": 0.0
+            },
+            "('source', 'contract-clause-update')": {
+                "match": 0,
+                "total": 200,
+                "rate": 0.0
+            },
+            "('derived', 'contract-clause-update')": {
+                "match": 0,
+                "total": 200,
+                "rate": 0.0
+            },
+            "('source', 'evidence-reweight')": {
+                "match": 0,
+                "total": 200,
+                "rate": 0.0
+            },
+            "('derived', 'evidence-reweight')": {
+                "match": 0,
+                "total": 200,
+                "rate": 0.0
+            },
+            "('source', 'negation-update')": {
+                "match": 0,
+                "total": 200,
+                "rate": 0.0
+            },
+            "('derived', 'negation-update')": {
+                "match": 0,
+                "total": 200,
+                "rate": 0.0
+            },
+            "('source', 'quantifier-update')": {
+                "match": 0,
+                "total": 200,
+                "rate": 0.0
+            },
+            "('derived', 'quantifier-update')": {
+                "match": 0,
+                "total": 200,
+                "rate": 0.0
+            },
+            "('source', 'self-contradiction')": {
+                "match": 0,
+                "total": 200,
+                "rate": 0.0
+            },
+            "('derived', 'self-contradiction')": {
+                "match": 0,
+                "total": 200,
+                "rate": 0.0
+            },
+            "('source', 'context-exception')": {
+                "match": 0,
+                "total": 200,
+                "rate": 0.0
+            },
+            "('derived', 'context-exception')": {
+                "match": 0,
+                "total": 200,
+                "rate": 0.0
+            },
+            "('source', 'knowledge-conflict')": {
+                "match": 0,
+                "total": 200,
+                "rate": 0.0
+            },
+            "('derived', 'knowledge-conflict')": {
+                "match": 0,
+                "total": 200,
+                "rate": 0.0
+            },
+            "('source', 'story-fact-revision')": {
+                "match": 0,
+                "total": 200,
+                "rate": 0.0
+            },
+            "('derived', 'story-fact-revision')": {
+                "match": 0,
+                "total": 200,
+                "rate": 0.0
+            }
+        },
+        "answer_new_exact_in_session2_overall": {
+            "match": 0,
+            "total": 4800,
+            "rate": 0.0
+        },
+        "derived_relation_update_session2_rate": 0.0,
+        "source_nonliteral_answer_new_exact_in_session2": {
+            "match": 0,
+            "total": 2400,
+            "rate": 0.0
+        }
+    },
+    "thresholds": {
+        "template_dup_factor_max": 5.0,
+        "derived_relation_s2_leak_max": 0.2,
+        "answer_new_s2_leak_max": 0.0,
+        "source_nonliteral_min": 1.0,
+        "unchanged_rate_min": 0.0,
+        "derived_hop3_min": 1.0,
+        "uncertain_new_min": 0.0,
+        "source_nonliteral_s2_leak_max": 0.0,
+        "multi_round_case_min": 0.0
+    },
+    "warnings": []
+}

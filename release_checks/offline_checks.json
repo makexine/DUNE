@@ -1,0 +1,143 @@
+[
+  {
+    "command": [
+      "python3",
+      "-B",
+      "dune_core_release/example.py"
+    ],
+    "exit_code": 0,
+    "output": "\nG1: before QA1 writeback and Session 2\nmeeting_old        validity=1.000 currentness=1.000 activity=1.000\ncalendar_old       validity=1.000 currentness=1.000 activity=1.000\ntravel_time        validity=1.000 currentness=1.000 activity=1.000\n\nG2: after incremental maintenance and full-graph propagation\nmeeting_old        validity=1.000 currentness=0.333 activity=0.333\ncalendar_old       validity=1.000 currentness=0.333 activity=0.333\ntravel_time        validity=1.000 currentness=1.000 activity=1.000\nqa1_answer         validity=1.000 currentness=0.333 activity=0.333\nmeeting_new        validity=1.000 currentness=1.000 activity=1.000\n\nTop evidence for: When does the meeting start?\n1.000  The meeting now starts at 15:30.\n0.333  The meeting starts at 16:00.\n0.333  The calendar confirms a 16:00 meeting.\n"
+  },
+  {
+    "command": [
+      "python3",
+      "-B",
+      "scripts/retrieve_dune.py",
+      "--help"
+    ],
+    "exit_code": 0,
+    "output": "usage: retrieve_dune.py [-h] --snapshot-root SNAPSHOT_ROOT --dataset-name\n                        DATASET_NAME --round {1,2} --sample-id SAMPLE_ID\n                        --question QUESTION [--top-k TOP_K]\n\nRetrieve from a precomputed DUNE graph without a baseline package or API call.\n\noptional arguments:\n  -h, --help            show this help message and exit\n  --snapshot-root SNAPSHOT_ROOT\n  --dataset-name DATASET_NAME\n  --round {1,2}\n  --sample-id SAMPLE_ID\n  --question QUESTION\n  --top-k TOP_K\n"
+  },
+  {
+    "command": [
+      "python3",
+      "-B",
+      "scripts/audit_runtime_label_isolation.py",
+      "dataset/drm_se.json"
+    ],
+    "exit_code": 0,
+    "output": "{\n  \"status\": \"ok\",\n  \"dataset\": \"dataset/drm_se.json\",\n  \"sample_index\": 0,\n  \"records\": 14,\n  \"nodes\": 28,\n  \"edges\": 7,\n  \"runtime_metadata_policy\": \"blind_v1\"\n}\n"
+  },
+  {
+    "command": [
+      "python3",
+      "-B",
+      "scripts/dataset_audit.py",
+      "--input",
+      "dataset/drm_se.json",
+      "--output",
+      "release_checks/drm_se_audit.json",
+      "--answer-new-s2-leak-max",
+      "0",
+      "--fail-on-warning",
+      "--source_nonliteral_min",
+      "1",
+      "--source_nonliteral_s2_leak_max",
+      "0",
+      "--derived_hop3_min",
+      "1"
+    ],
+    "exit_code": 0,
+    "output": "[audit] dataset=dataset/drm_se.json samples=2400 qa=4800\n[audit] template_dup_factor=1.000 (threshold=5.0)\n[audit] derived_relation_session2_leakage=0.000 (threshold=0.2)\n[audit] answer_new_session2_leakage=0.000 (threshold=0.0)\n[audit] warnings: none\n[audit] report saved: release_checks/drm_se_audit.json\n"
+  },
+  {
+    "command": [
+      "python3",
+      "-B",
+      "scripts/audit_runtime_label_isolation.py",
+      "dataset/drm_tool.json"
+    ],
+    "exit_code": 0,
+    "output": "{\n  \"status\": \"ok\",\n  \"dataset\": \"dataset/drm_tool.json\",\n  \"sample_index\": 0,\n  \"records\": 8,\n  \"nodes\": 25,\n  \"edges\": 7,\n  \"runtime_metadata_policy\": \"blind_v1\"\n}\n"
+  },
+  {
+    "command": [
+      "python3",
+      "-B",
+      "scripts/dataset_audit.py",
+      "--input",
+      "dataset/drm_tool.json",
+      "--output",
+      "release_checks/drm_tool_audit.json",
+      "--answer-new-s2-leak-max",
+      "0",
+      "--fail-on-warning"
+    ],
+    "exit_code": 0,
+    "output": "[audit] dataset=dataset/drm_tool.json samples=400 qa=800\n[audit] template_dup_factor=1.000 (threshold=5.0)\n[audit] derived_relation_session2_leakage=n/a\n[audit] answer_new_session2_leakage=0.000 (threshold=0.0)\n[audit] warnings: none\n[audit] report saved: release_checks/drm_tool_audit.json\n"
+  },
+  {
+    "command": [
+      "python3",
+      "-B",
+      "scripts/build_global_propagation_snapshot.py",
+      "--dataset-name",
+      "drm_se",
+      "--dataset-path",
+      "dataset/drm_se.json",
+      "--output-root",
+      "/tmp/dune_public_v2_graph",
+      "--round",
+      "1",
+      "--max-conversations",
+      "1"
+    ],
+    "exit_code": 0,
+    "output": "\"qa_writeback_provenance_node_refs\": 0,\n  \"qa_writeback_unresolved_provenance_node_refs\": 0,\n  \"inherited_records\": 0,\n  \"inherited_nodes\": 0,\n  \"inherited_edges\": 0,\n  \"incremental_records\": 6,\n  \"incremental_nodes\": 10,\n  \"incremental_edges\": 3,\n  \"nodes\": 10,\n  \"edges\": 3,\n  \"corpus_hash\": \"48efac12a999c8f22978bf87986674e38d919c15b8e5d61415740a915b01b48c\",\n  \"inference_config_hash\": \"20f2598cade9f6b19a921e2aef9247e75abe614ad24710f45614e75c6e4a2428\",\n  \"parser_counts\": {\n    \"simple_fallback\": 10\n  },\n  \"relation_counts\": {\n    \"supports\": 3\n  },\n  \"propagation\": {\n    \"mode\": \"hlmrf\",\n    \"model\": \"hlmrf_v3_provenance_lineage\",\n    \"solver\": \"projected_gradient+hard_lineage_projection\",\n    \"strength\": 1.0,\n    \"weights\": {\n      \"prior\": 1.0,\n      \"current_prior\": 1.0,\n      \"supports\": 1.0,\n      \"contradicts\": 0.8,\n      \"depends_on\": 12.0,\n      \"supersedes\": 8.0\n    },\n    \"max_iterations\": 200,\n    \"convergence_eps\": 1e-05,\n    \"iterations_run\": 6,\n    \"converged\": true,\n    \"max_delta\": 8.53e-06,\n    \"objective_initial\": 0.0005832,\n    \"objective_final\": 0.00017152,\n    \"warm_start\": false,\n    \"warm_started_nodes\": 0,\n    \"inference_scope\": \"full_updated_graph\",\n    \"config_hash\": \"20f2598cade9f6b19a921e2aef9247e75abe614ad24710f45614e75c6e4a2428\",\n    \"legacy_parameters_ignored\": {\n      \"speed\": 0.18,\n      \"damping\": 0.15,\n      \"hop_decay\": 0.92,\n      \"time_decay\": 0.03\n    }\n  },\n  \"snapshot_path\": \"/private/tmp/dune_public_v2_graph/drm_se/derived/round_1\"\n}\n"
+  },
+  {
+    "command": [
+      "python3",
+      "-B",
+      "scripts/retrieve_dune.py",
+      "--snapshot-root",
+      "/tmp/dune_public_v2_graph",
+      "--dataset-name",
+      "drm_se",
+      "--round",
+      "1",
+      "--sample-id",
+      "1",
+      "--question",
+      "For the final entry in the security onboarding case, what time should the calendar show for the client review now? Please base it on the latest information."
+    ],
+    "exit_code": 0,
+    "output": "Retrieval returned JSON successfully."
+  },
+  {
+    "command": [
+      "python3",
+      "-B",
+      "scripts/audit_runtime_label_isolation.py",
+      "dataset/drm_ep.json"
+    ],
+    "exit_code": 0,
+    "output": "{\n  \"status\": \"ok\",\n  \"dataset\": \"dataset/drm_ep.json\",\n  \"sample_index\": 0,\n  \"records\": 8,\n  \"nodes\": 31,\n  \"edges\": 7,\n  \"runtime_metadata_policy\": \"blind_v1\"\n}\n"
+  },
+  {
+    "command": [
+      "python3",
+      "-B",
+      "scripts/dataset_audit.py",
+      "--input",
+      "dataset/drm_ep.json",
+      "--output",
+      "release_checks/drm_ep_audit.json",
+      "--answer-new-s2-leak-max",
+      "0",
+      "--fail-on-warning"
+    ],
+    "exit_code": 2,
+    "output": "[audit] dataset=dataset/drm_ep.json samples=400 qa=800\n[audit] template_dup_factor=1.000 (threshold=5.0)\n[audit] derived_relation_session2_leakage=n/a\n[audit] answer_new_session2_leakage=0.500 (threshold=0.0)\n[audit] warnings:\n  - answer_new_session2_leakage: New answers are too often directly exposed in session_2. (value=0.5, threshold=0.0)\n[audit] report saved: release_checks/drm_ep_audit.json\n"
+  }
+]
